@@ -551,25 +551,26 @@ aside.notes{display:none !important}
   <div class="k">Why existing fixes don't work · How each one works</div>
   <h2>Every fix moves the call somewhere else first</h2>
   <style>
-    .mech { width:100%; border-collapse:collapse; font-size:20px; line-height:1.35; margin-top:6px; }
-    .mech th { text-align:left; font-size:16px; letter-spacing:.08em; text-transform:uppercase; color:var(--m); padding:8px 14px; border-bottom:2px solid var(--line); }
-    .mech td { padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
-    .mech td.n { font-weight:800; white-space:nowrap; }
+    .mech { width:100%; border-collapse:collapse; font-size:19px; line-height:1.32; margin-top:2px; }
+    .mech th { text-align:left; font-size:15px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:6px 10px; border-bottom:2px solid var(--line); }
+    .mech td { padding:11px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    .mech td.n { font-weight:800; }
     .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; border-bottom:none; }
   </style>
   <table class="mech">
-    <thead><tr><th>Product</th><th>Who handles the missed call</th><th>What the owner has to set up</th><th>Texting</th></tr></thead>
+    <colgroup><col style="width:13%"><col style="width:15%"><col style="width:24%"><col style="width:28%"><col style="width:20%"></colgroup>
+    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th></tr></thead>
     <tbody>
-      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers</td><td>Forward your calls to a number they set up, or port your number (7–10 business days)</td><td>Receptionist can send a follow-up text</td></tr>
-      <tr><td class="n">My AI Front Desk</td><td>An AI voice answers</td><td>Forward your business line to the AI's own number</td><td>AI can text the caller during or after the call</td></tr>
-      <tr><td class="n">Birdeye</td><td>An AI voice answers</td><td>Forward your main line to a dedicated Birdeye number</td><td>Auto-reply text after the caller hangs up</td></tr>
-      <tr><td class="n">GoHighLevel</td><td>A voice AI agent, or an automatic text</td><td>Buy a number in HighLevel, or port yours (2–4 weeks)</td><td>“Missed Call Text Back” when a call goes unanswered</td></tr>
-      <tr><td class="n">Podium</td><td>Missed call gets a text, then the AI Employee chats</td><td>Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Text from the number now on Podium</td></tr>
-      <tr class="us"><td class="n">Missed Call AI</td><td>AI chats by text</td><td>Install the app on the owner's own Android phone. Nothing to forward or port</td><td>Text from the owner's own phone and number</td></tr>
+      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers the call</td><td>Forward to a Smith.ai number, or port your number (7–10 business days)</td><td>Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td>No. One set message; replies go to a number you choose</td></tr>
+      <tr><td class="n">My AI Front Desk</td><td>An AI voice answers</td><td>Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td></tr>
+      <tr><td class="n">Birdeye Receptionist</td><td>Takes a voicemail</td><td>Forward unanswered calls to a dedicated Birdeye number</td><td>One auto-reply text, only to mobile callers, from a Birdeye number</td><td>No. Staff carry on in the Birdeye inbox</td></tr>
+      <tr><td class="n">GoHighLevel</td><td>Rings a HighLevel number</td><td>Buy a HighLevel number, or port yours (2–4 weeks)</td><td>“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td>Not this feature. It sends one message</td></tr>
+      <tr><td class="n">Podium</td><td>Rings your number, now on Podium</td><td>Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td></tr>
+      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone. Nothing to forward or port</td><td>From the owner's own phone and SIM number</td><td>Yes. Asks the owner when it isn't sure</td></tr>
     </tbody>
   </table>
-  <div class="foot"><span>From each vendor's own help pages, read 2026-12-02: docs.smith.ai · myaifrontdesk.com/help · support.birdeye.com · help.gohighlevel.com · podium.my.site.com knowledge base</span><span>6b</span></div>
-  <aside class="notes">How do these tools actually work? Smith.ai: a real person answers. You forward your calls to them, or move your number over. My AI Front Desk and Birdeye: an AI voice answers, but only after you forward your line to their number. GoHighLevel and Podium: you move your number onto their platform, and a missed caller gets a text. Every one of them moves the call somewhere else first. We don't. The app sits on the owner's own phone, and the text comes from the owner's own number.</aside>
+  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com (help + ai-sms-agent) · support.birdeye.com · help.gohighlevel.com · podium.com/product/phones + Podium knowledge base</span><span>6b</span></div>
+  <aside class="notes">How do these tools actually work? Smith.ai: a real person answers. You forward your calls or move your number to them, and the most they text is one set message. My AI Front Desk: an AI voice answers, but you forward your line to their number first. Birdeye takes a voicemail and sends one auto-reply text from a Birdeye number. GoHighLevel and Podium: the call has to ring a number on their platform, so you buy a new number or move yours over. Podium's AI can then keep texting. Every one of them moves the call somewhere else first. We don't. The app is on the owner's own phone, and the text comes from the owner's own number.</aside>
 </section>
 
 <!-- 7. Switching -->
