@@ -222,7 +222,142 @@ aside.notes{display:none !important}
     <g transform="translate(206 440)"><rect width="300" height="62" rx="18" fill="#fff"/><text x="18" y="27" font-size="16" font-weight="800" fill="#165B43">TEXT SENT FROM YOUR NUMBER</text><text x="18" y="49" font-size="16" fill="#5F5A53">"Sorry we missed your call…"</text></g>
   </svg>
   <div class="foot" style="color:#a8cbb9"><span>Working prototype · pre-revenue · solo founder</span><span>1 / 15</span></div>
-  <aside class="notes">Hi Mitchell, thanks for making time. I&#x27;m the founder of GEASS Labs in Vancouver. We&#x27;re building Missed Call AI. Five minutes, then questions.</aside>
+  <aside class="notes">Hi Mitchell, thanks for making time. I&#x27;m the founder of GEASS Labs in Vancouver. We&#x27;re building Missed Call AI. I&#x27;ll show you the product first, then why we think it&#x27;s needed. About ten minutes, then questions.</aside>
+</section>
+
+<!-- 1b. What it is (Nicole 12-04: product first, demo first) -->
+<section class="slide">
+  <div class="k">What we built</div>
+  <h2>Missed Call AI: a receptionist that texts back for you</h2>
+  <div class="row" style="gap:44px; align-items:center; margin-top:10px">
+    <div style="flex:0 0 540px; display:flex; flex-direction:column; gap:18px">
+      <div class="card" style="padding:22px 26px; font-size:23px; line-height:1.5">📱 An Android app a small business owner installs on <b>their own phone</b>.</div>
+      <div class="card" style="padding:22px 26px; font-size:23px; line-height:1.5">📞 A customer calls and the owner can't pick up.</div>
+      <div class="card" style="padding:22px 26px; font-size:23px; line-height:1.5">💬 The app texts the customer <b>from the owner's own number</b>. An AI answers questions and takes down the job.</div>
+      <div class="card" style="padding:22px 26px; font-size:23px; line-height:1.5; background:#E3F1EA; color:#0F4935"><b>Built and working:</b> an installable Android APK.</div>
+    </div>
+    <div style="flex:1; text-align:center">
+      <video class="inline-demo" src="missed-call-ai-amii-demo-2026-12.mp4" poster="img/frame-9s.png" controls preload="metadata" style="width:100%; max-height:600px; border-radius:12px; background:#000"></video>
+      <div style="font-size:18px; color:var(--m); margin-top:10px">88-second demo: the Android app, then the AI behind it</div>
+    </div>
+  </div>
+  <div class="foot"><span>App screens use made-up demo data · harness uses a fictional sample plumbing business</span><span>2</span></div>
+  <aside class="notes">Here is what we built. Missed Call AI is an Android app. A small business owner puts it on their own phone. When a customer calls and the owner can't answer, the app texts the customer back from the owner's own number. Then an AI chats with the customer, answers questions, and takes down the job. It works today as an Android APK. Let me show you a short demo. (Play the video, 88 seconds.)</aside>
+</section>
+
+<!-- 9. How it works -->
+<section class="slide">
+  <div class="k">How it works</div>
+  <h2>From missed call to a ready lead, in five steps</h2>
+  <svg viewBox="0 0 1440 600" width="1440" height="600">
+    <g font-size="19">
+      <!-- column centers: 140, 430, 720, 1010, 1300 -->
+      <use href="#customer" x="65" y="40" width="150" height="250"/>
+      <text x="140" y="330" text-anchor="middle" font-weight="800" font-size="23">1 · Customer calls</text>
+      <text x="140" y="358" text-anchor="middle" fill="#5F5A53">the owner's usual number</text>
+      <path d="M235 180 L 320 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <use href="#phone-ring" x="345" y="60" width="170" height="198"/>
+      <use href="#missed" x="360" y="262" width="140" height="44"/>
+      <text x="430" y="330" text-anchor="middle" font-weight="800" font-size="23">2 · Owner misses it</text>
+      <text x="430" y="358" text-anchor="middle" fill="#5F5A53">the app sees it, if on duty</text>
+      <path d="M535 180 L 600 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <rect x="610" y="30" width="220" height="270" rx="26" fill="#1D1B18"/><rect x="622" y="46" width="196" height="238" rx="16" fill="#fff"/>
+      <text x="720" y="70" text-anchor="middle" font-size="13" fill="#5F5A53">from the owner's number</text>
+      <rect x="636" y="84" width="170" height="92" rx="14" fill="#C6ECD6"/>
+      <text x="648" y="110" font-size="15" fill="#0F4935">Hi, sorry we missed</text><text x="648" y="132" font-size="15" fill="#0F4935">your call. What do</text><text x="648" y="154" font-size="15" fill="#0F4935">you need help with?</text>
+      <text x="720" y="330" text-anchor="middle" font-weight="800" font-size="23">3 · One text back</text>
+      <text x="720" y="358" text-anchor="middle" fill="#5F5A53">from the owner's own phone</text>
+      <path d="M840 180 L 890 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <rect x="895" y="30" width="230" height="270" rx="22" fill="#FFFDFA" stroke="#D0C8BE"/>
+      <rect x="907" y="48" width="170" height="44" rx="12" fill="#EDE7DF"/><text x="919" y="76" font-size="15">Leak under the sink</text>
+      <rect x="943" y="104" width="172" height="66" rx="12" fill="#165B43"/><text x="955" y="130" font-size="15" fill="#fff">Water still running?</text><text x="955" y="152" font-size="15" fill="#fff">Send a photo?</text>
+      <rect x="907" y="182" width="170" height="44" rx="12" fill="#EDE7DF"/><text x="919" y="210" font-size="15">Slow drip, after 3pm</text>
+      <rect x="943" y="238" width="172" height="44" rx="12" fill="#165B43"/><text x="955" y="266" font-size="15" fill="#fff">Thanks, noted!</text>
+      <text x="1010" y="330" text-anchor="middle" font-weight="800" font-size="23">4 · AI does intake</text>
+      <text x="1010" y="358" text-anchor="middle" fill="#5F5A53">only from owner-approved info</text>
+      <path d="M1135 180 L 1185 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <use href="#owner" x="1225" y="30" width="150" height="250"/>
+      <rect x="1200" y="180" width="200" height="96" rx="16" fill="#FFE1DC" stroke="#F2C3BA"/>
+      <text x="1214" y="208" font-size="15" font-weight="800" fill="#7B3327">URGENT · Leak</text><text x="1214" y="232" font-size="15" fill="#7B3327">Quote likely</text><text x="1214" y="256" font-size="15" fill="#7B3327">Call back after 3pm</text>
+      <text x="1300" y="330" text-anchor="middle" font-weight="800" font-size="23">5 · Owner gets a lead</text>
+      <text x="1300" y="358" text-anchor="middle" fill="#5F5A53">and can take over anytime</text>
+
+      <rect x="170" y="440" width="1100" height="70" rx="35" fill="#165B43"/>
+      <text x="720" y="484" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">Not sure of a price or time? It asks the owner, who answers in a few words. The AI writes the reply.</text>
+      <text x="720" y="560" text-anchor="middle" font-size="21" fill="#1D1B18" font-style="italic">"Nobody leaves voicemails anymore but they will reply to a text."</text>
+      <text x="720" y="588" text-anchor="middle" font-size="15" fill="#5F5A53">Aggravating-Stock340, r/smallbusiness, Mar 31 2026 · reddit.com/r/smallbusiness/comments/1s0eb7z/_/odffxd0</text>
+    </g>
+  </svg>
+  <div class="foot"><span>Missed Call AI · GEASS Labs Inc.</span><span>11 / 15</span></div>
+  <aside class="notes">The customer calls, the owner misses it, the app texts from the owner&#x27;s phone, and the AI collects the details. The owner gets a clean lead.</aside>
+</section>
+
+<!-- Owner answers in a few words -->
+<section class="slide">
+  <div class="k">How it works · When the AI isn't sure</div>
+  <h2>Owner answers in a few words. AI writes the reply.</h2>
+  <svg viewBox="0 0 1440 600" width="1440" height="600">
+    <g font-size="19">
+      <!-- column 1: customer asks -->
+      <use href="#customer" x="40" y="70" width="140" height="235"/>
+      <rect x="190" y="80" width="250" height="96" rx="16" fill="#EDE7DF"/>
+      <text x="206" y="112" font-size="18">How much to fix a</text><text x="206" y="136" font-size="18">leak under the sink?</text><text x="206" y="160" font-size="18">Can you come tomorrow?</text>
+      <text x="240" y="380" text-anchor="middle" font-weight="800" font-size="23">1 · Customer asks</text>
+      <text x="240" y="408" text-anchor="middle" fill="#5F5A53">a price and a time</text>
+      <path d="M455 200 L 515 200" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <!-- column 2: AI asks owner, owner types a few words -->
+      <rect x="530" y="20" width="380" height="330" rx="34" fill="#1D1B18"/><rect x="546" y="40" width="348" height="290" rx="22" fill="#fff"/>
+      <text x="720" y="70" text-anchor="middle" font-size="14" fill="#5F5A53">Missed Call AI · to the owner only</text>
+      <rect x="562" y="86" width="300" height="96" rx="14" fill="#C6ECD6"/>
+      <text x="576" y="114" font-size="16" fill="#0F4935">New lead wants a price for a</text><text x="576" y="136" font-size="16" fill="#0F4935">sink leak and a time tomorrow.</text><text x="576" y="160" font-size="16" fill="#0F4935" font-weight="800">What should I tell them?</text>
+      <rect x="682" y="206" width="196" height="54" rx="14" fill="#165B43"/>
+      <text x="698" y="241" font-size="22" fill="#fff" font-weight="800">150, tmr 2-4</text>
+      <text x="870" y="290" text-anchor="end" font-size="14" fill="#5F5A53">owner typed 12 characters</text>
+      <text x="720" y="380" text-anchor="middle" font-weight="800" font-size="23">2 · AI asks the owner</text>
+      <text x="720" y="408" text-anchor="middle" fill="#5F5A53">instead of guessing; owner replies in a few words</text>
+      <path d="M925 200 L 985 200" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
+
+      <!-- column 3: full reply to customer -->
+      <rect x="1000" y="20" width="400" height="330" rx="34" fill="#1D1B18"/><rect x="1016" y="40" width="368" height="290" rx="22" fill="#fff"/>
+      <text x="1200" y="70" text-anchor="middle" font-size="14" fill="#5F5A53">from the owner's number</text>
+      <rect x="1032" y="86" width="336" height="200" rx="14" fill="#165B43"/>
+      <text x="1048" y="118" font-size="17" fill="#fff">Thanks for waiting! A sink leak</text>
+      <text x="1048" y="142" font-size="17" fill="#fff">repair is $150. We can come</text>
+      <text x="1048" y="166" font-size="17" fill="#fff">tomorrow between 2 and 4 pm.</text>
+      <text x="1048" y="190" font-size="17" fill="#fff">Does that work for you? Please</text>
+      <text x="1048" y="214" font-size="17" fill="#fff">send your address and I'll</text>
+      <text x="1048" y="238" font-size="17" fill="#fff">book you in.</text>
+      <text x="1200" y="380" text-anchor="middle" font-weight="800" font-size="23">3 · Customer gets a full reply</text>
+      <text x="1200" y="408" text-anchor="middle" fill="#5F5A53">polite, complete, in their language</text>
+
+      <rect x="170" y="470" width="1100" height="70" rx="35" fill="#165B43"/>
+      <text x="720" y="514" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">The owner stays in control of prices and times, without typing every word.</text>
+    </g>
+  </svg>
+  <div class="foot"><span>Example with a fictional plumbing business</span><span>14 / 18</span></div>
+  <aside class="notes">If the AI isn&#x27;t sure, it asks the owner privately. The owner types &quot;150, tmr 2-4&quot;, and the customer gets a full reply.</aside>
+</section>
+
+<!-- 10. Product -->
+<section class="slide product-slide">
+  <div class="k">What we built</div>
+  <h2>What the owner sees after a missed call</h2>
+  <div class="row" style="gap:30px; align-items:flex-start">
+    <div style="text-align:center"><div style="border:8px solid #1D1B18; border-radius:30px; overflow:hidden; width:290px; height:580px"><img src="img/frame-9s.png" style="width:100%"></div><div style="font-size:19px; margin-top:12px; color:var(--m)"><b style="color:var(--t)">App:</b> on duty, leads to call back</div></div>
+    <div style="text-align:center"><div style="border:8px solid #1D1B18; border-radius:30px; overflow:hidden; width:290px; height:580px"><img src="img/frame-17s.png" style="width:100%"></div><div style="font-size:19px; margin-top:12px; color:var(--m)"><b style="color:var(--t)">App:</b> the lead's conversation</div></div>
+    <div style="flex:1; display:flex; flex-direction:column; gap:20px">
+      <div class="card" style="padding:24px"><div style="font-size:24px; font-weight:800; margin-bottom:14px">Behind the app: the chatbot harness</div>
+        <div style="font-size:21px; line-height:1.6; color:var(--m)">📄 The owner uploads a price list and FAQ; it becomes business memory.<br>💬 The bot answers customers only from what the owner approved.<br>🙋 Not sure of a price or time? It asks the owner first.</div></div>
+      <div class="card" style="padding:24px; display:flex; flex-direction:column; gap:14px; align-items:flex-start"><div style="font-size:21px; color:var(--m)">The 88-second demo shows a missed call turning into a lead.</div><button class="playbtn" onclick="openPlayer(event)">▶ Play the 88-second demo</button></div>
+    </div>
+  </div>
+  <div class="foot"><span>App screens use made-up demo data · harness uses a fictional sample plumbing business</span><span>12 / 15</span></div>
+  <aside class="notes">This is what the owner sees: leads to call back, and the conversation the AI had. That&#x27;s the product. Now, why do we think owners need it?</aside>
 </section>
 
 <!-- 2. The moment -->
@@ -736,121 +871,6 @@ aside.notes{display:none !important}
   <aside class="notes">So we plan five, fifteen and twenty-five dollars a month. One saved plumbing job pays for over a year.</aside>
 </section>
 
-<!-- 9. How it works -->
-<section class="slide">
-  <div class="k">How it works</div>
-  <h2>From missed call to a ready lead, in five steps</h2>
-  <svg viewBox="0 0 1440 600" width="1440" height="600">
-    <g font-size="19">
-      <!-- column centers: 140, 430, 720, 1010, 1300 -->
-      <use href="#customer" x="65" y="40" width="150" height="250"/>
-      <text x="140" y="330" text-anchor="middle" font-weight="800" font-size="23">1 · Customer calls</text>
-      <text x="140" y="358" text-anchor="middle" fill="#5F5A53">the owner's usual number</text>
-      <path d="M235 180 L 320 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <use href="#phone-ring" x="345" y="60" width="170" height="198"/>
-      <use href="#missed" x="360" y="262" width="140" height="44"/>
-      <text x="430" y="330" text-anchor="middle" font-weight="800" font-size="23">2 · Owner misses it</text>
-      <text x="430" y="358" text-anchor="middle" fill="#5F5A53">the app sees it, if on duty</text>
-      <path d="M535 180 L 600 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <rect x="610" y="30" width="220" height="270" rx="26" fill="#1D1B18"/><rect x="622" y="46" width="196" height="238" rx="16" fill="#fff"/>
-      <text x="720" y="70" text-anchor="middle" font-size="13" fill="#5F5A53">from the owner's number</text>
-      <rect x="636" y="84" width="170" height="92" rx="14" fill="#C6ECD6"/>
-      <text x="648" y="110" font-size="15" fill="#0F4935">Hi, sorry we missed</text><text x="648" y="132" font-size="15" fill="#0F4935">your call. What do</text><text x="648" y="154" font-size="15" fill="#0F4935">you need help with?</text>
-      <text x="720" y="330" text-anchor="middle" font-weight="800" font-size="23">3 · One text back</text>
-      <text x="720" y="358" text-anchor="middle" fill="#5F5A53">from the owner's own phone</text>
-      <path d="M840 180 L 890 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <rect x="895" y="30" width="230" height="270" rx="22" fill="#FFFDFA" stroke="#D0C8BE"/>
-      <rect x="907" y="48" width="170" height="44" rx="12" fill="#EDE7DF"/><text x="919" y="76" font-size="15">Leak under the sink</text>
-      <rect x="943" y="104" width="172" height="66" rx="12" fill="#165B43"/><text x="955" y="130" font-size="15" fill="#fff">Water still running?</text><text x="955" y="152" font-size="15" fill="#fff">Send a photo?</text>
-      <rect x="907" y="182" width="170" height="44" rx="12" fill="#EDE7DF"/><text x="919" y="210" font-size="15">Slow drip, after 3pm</text>
-      <rect x="943" y="238" width="172" height="44" rx="12" fill="#165B43"/><text x="955" y="266" font-size="15" fill="#fff">Thanks, noted!</text>
-      <text x="1010" y="330" text-anchor="middle" font-weight="800" font-size="23">4 · AI does intake</text>
-      <text x="1010" y="358" text-anchor="middle" fill="#5F5A53">only from owner-approved info</text>
-      <path d="M1135 180 L 1185 180" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <use href="#owner" x="1225" y="30" width="150" height="250"/>
-      <rect x="1200" y="180" width="200" height="96" rx="16" fill="#FFE1DC" stroke="#F2C3BA"/>
-      <text x="1214" y="208" font-size="15" font-weight="800" fill="#7B3327">URGENT · Leak</text><text x="1214" y="232" font-size="15" fill="#7B3327">Quote likely</text><text x="1214" y="256" font-size="15" fill="#7B3327">Call back after 3pm</text>
-      <text x="1300" y="330" text-anchor="middle" font-weight="800" font-size="23">5 · Owner gets a lead</text>
-      <text x="1300" y="358" text-anchor="middle" fill="#5F5A53">and can take over anytime</text>
-
-      <rect x="170" y="440" width="1100" height="70" rx="35" fill="#165B43"/>
-      <text x="720" y="484" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">Not sure of a price or time? It asks the owner, who answers in a few words. The AI writes the reply.</text>
-      <text x="720" y="560" text-anchor="middle" font-size="21" fill="#1D1B18" font-style="italic">"Nobody leaves voicemails anymore but they will reply to a text."</text>
-      <text x="720" y="588" text-anchor="middle" font-size="15" fill="#5F5A53">Aggravating-Stock340, r/smallbusiness, Mar 31 2026 · reddit.com/r/smallbusiness/comments/1s0eb7z/_/odffxd0</text>
-    </g>
-  </svg>
-  <div class="foot"><span>Missed Call AI · GEASS Labs Inc.</span><span>11 / 15</span></div>
-  <aside class="notes">The customer calls, the owner misses it, the app texts from the owner&#x27;s phone, and the AI collects the details. The owner gets a clean lead.</aside>
-</section>
-
-<!-- Owner answers in a few words -->
-<section class="slide">
-  <div class="k">How it works · When the AI isn't sure</div>
-  <h2>Owner answers in a few words. AI writes the reply.</h2>
-  <svg viewBox="0 0 1440 600" width="1440" height="600">
-    <g font-size="19">
-      <!-- column 1: customer asks -->
-      <use href="#customer" x="40" y="70" width="140" height="235"/>
-      <rect x="190" y="80" width="250" height="96" rx="16" fill="#EDE7DF"/>
-      <text x="206" y="112" font-size="18">How much to fix a</text><text x="206" y="136" font-size="18">leak under the sink?</text><text x="206" y="160" font-size="18">Can you come tomorrow?</text>
-      <text x="240" y="380" text-anchor="middle" font-weight="800" font-size="23">1 · Customer asks</text>
-      <text x="240" y="408" text-anchor="middle" fill="#5F5A53">a price and a time</text>
-      <path d="M455 200 L 515 200" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <!-- column 2: AI asks owner, owner types a few words -->
-      <rect x="530" y="20" width="380" height="330" rx="34" fill="#1D1B18"/><rect x="546" y="40" width="348" height="290" rx="22" fill="#fff"/>
-      <text x="720" y="70" text-anchor="middle" font-size="14" fill="#5F5A53">Missed Call AI · to the owner only</text>
-      <rect x="562" y="86" width="300" height="96" rx="14" fill="#C6ECD6"/>
-      <text x="576" y="114" font-size="16" fill="#0F4935">New lead wants a price for a</text><text x="576" y="136" font-size="16" fill="#0F4935">sink leak and a time tomorrow.</text><text x="576" y="160" font-size="16" fill="#0F4935" font-weight="800">What should I tell them?</text>
-      <rect x="682" y="206" width="196" height="54" rx="14" fill="#165B43"/>
-      <text x="698" y="241" font-size="22" fill="#fff" font-weight="800">150, tmr 2-4</text>
-      <text x="870" y="290" text-anchor="end" font-size="14" fill="#5F5A53">owner typed 12 characters</text>
-      <text x="720" y="380" text-anchor="middle" font-weight="800" font-size="23">2 · AI asks the owner</text>
-      <text x="720" y="408" text-anchor="middle" fill="#5F5A53">instead of guessing; owner replies in a few words</text>
-      <path d="M925 200 L 985 200" stroke="#5F5A53" stroke-width="4" marker-end="url(#arrow)"/>
-
-      <!-- column 3: full reply to customer -->
-      <rect x="1000" y="20" width="400" height="330" rx="34" fill="#1D1B18"/><rect x="1016" y="40" width="368" height="290" rx="22" fill="#fff"/>
-      <text x="1200" y="70" text-anchor="middle" font-size="14" fill="#5F5A53">from the owner's number</text>
-      <rect x="1032" y="86" width="336" height="200" rx="14" fill="#165B43"/>
-      <text x="1048" y="118" font-size="17" fill="#fff">Thanks for waiting! A sink leak</text>
-      <text x="1048" y="142" font-size="17" fill="#fff">repair is $150. We can come</text>
-      <text x="1048" y="166" font-size="17" fill="#fff">tomorrow between 2 and 4 pm.</text>
-      <text x="1048" y="190" font-size="17" fill="#fff">Does that work for you? Please</text>
-      <text x="1048" y="214" font-size="17" fill="#fff">send your address and I'll</text>
-      <text x="1048" y="238" font-size="17" fill="#fff">book you in.</text>
-      <text x="1200" y="380" text-anchor="middle" font-weight="800" font-size="23">3 · Customer gets a full reply</text>
-      <text x="1200" y="408" text-anchor="middle" fill="#5F5A53">polite, complete, in their language</text>
-
-      <rect x="170" y="470" width="1100" height="70" rx="35" fill="#165B43"/>
-      <text x="720" y="514" text-anchor="middle" font-size="24" fill="#fff" font-weight="700">The owner stays in control of prices and times, without typing every word.</text>
-    </g>
-  </svg>
-  <div class="foot"><span>Example with a fictional plumbing business</span><span>14 / 18</span></div>
-  <aside class="notes">If the AI isn&#x27;t sure, it asks the owner privately. The owner types &quot;150, tmr 2-4&quot;, and the customer gets a full reply.</aside>
-</section>
-
-<!-- 10. Product -->
-<section class="slide product-slide">
-  <div class="k">What we built</div>
-  <h2>What the owner sees after a missed call</h2>
-  <div class="row" style="gap:30px; align-items:flex-start">
-    <div style="text-align:center"><div style="border:8px solid #1D1B18; border-radius:30px; overflow:hidden; width:290px; height:580px"><img src="img/frame-9s.png" style="width:100%"></div><div style="font-size:19px; margin-top:12px; color:var(--m)"><b style="color:var(--t)">App:</b> on duty, leads to call back</div></div>
-    <div style="text-align:center"><div style="border:8px solid #1D1B18; border-radius:30px; overflow:hidden; width:290px; height:580px"><img src="img/frame-17s.png" style="width:100%"></div><div style="font-size:19px; margin-top:12px; color:var(--m)"><b style="color:var(--t)">App:</b> the lead's conversation</div></div>
-    <div style="flex:1; display:flex; flex-direction:column; gap:20px">
-      <div class="card" style="padding:24px"><div style="font-size:24px; font-weight:800; margin-bottom:14px">Behind the app: the chatbot harness</div>
-        <div style="font-size:21px; line-height:1.6; color:var(--m)">📄 The owner uploads a price list and FAQ; it becomes business memory.<br>💬 The bot answers customers only from what the owner approved.<br>🙋 Not sure of a price or time? It asks the owner first.</div></div>
-      <div class="card" style="padding:24px; display:flex; flex-direction:column; gap:14px; align-items:flex-start"><div style="font-size:21px; color:var(--m)">The 88-second demo shows a missed call turning into a lead.</div><button class="playbtn" onclick="openPlayer(event)">▶ Play the 88-second demo</button></div>
-    </div>
-  </div>
-  <div class="foot"><span>App screens use made-up demo data · harness uses a fictional sample plumbing business</span><span>12 / 15</span></div>
-  <aside class="notes">This is what the owner sees: leads to call back, and the conversation the AI had. I can play an 88-second demo if you&#x27;d like.</aside>
-</section>
-
 <!-- 11. Where we are -->
 <section class="slide">
   <div class="k">Where we are</div>
@@ -964,7 +984,7 @@ aside.notes{display:none !important}
     else if(e.key==='Home') show(0); else if(e.key==='End') show(slides.length-1);
     else if(e.key==='n'||e.key==='N'){ openNotes(); }
     else if(e.key==='f'||e.key==='F'){ document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen(); } });
-  addEventListener('click',e=>{ if(e.target.closest('a,button,#player')) return; (e.clientX>innerWidth/3)?show(i+1):show(i-1); });
+  addEventListener('click',e=>{ if(e.target.closest('a,button,video,#player')) return; (e.clientX>innerWidth/3)?show(i+1):show(i-1); });
   addEventListener('resize',fit);
   window.openPlayer=e=>{ e.stopPropagation(); const p=document.getElementById('player'); p.classList.add('open'); document.getElementById('vid').play(); };
   window.closePlayer=e=>{ if(e&&e.target.id==='vid') return; const p=document.getElementById('player'); p.classList.remove('open'); document.getElementById('vid').pause(); };
