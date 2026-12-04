@@ -529,7 +529,7 @@ aside.notes{display:none !important}
       <text x="400" y="250" text-anchor="end">GoHighLevel CRM</text>
       <rect x="476" y="226" width="232" height="36" rx="8" fill="#E57E73"/><rect x="420" y="226" width="56" height="36" rx="8" fill="#C0392B"/><text x="718" y="252" font-weight="800">$97–497 + usage fees</text>
       <text x="400" y="320" text-anchor="end">My AI Front Desk</text>
-      <rect x="420" y="296" width="57" height="36" rx="8" fill="#C0392B"/><text x="487" y="322" font-weight="800">$79–99</text>
+      <rect x="420" y="296" width="57" height="36" rx="8" fill="#C0392B"/><text x="487" y="322" font-weight="800">$99</text>
       <text x="400" y="390" text-anchor="end">Podium · Birdeye</text>
       <rect x="420" y="366" width="300" height="36" rx="8" fill="none" stroke="#C0392B" stroke-width="3" stroke-dasharray="10 8"/><text x="730" y="392" font-weight="800">? book a sales call to get a price</text>
       <text x="400" y="470" text-anchor="end" font-weight="800" fill="#165B43">Missed Call AI (planned)</text>
@@ -551,13 +551,13 @@ aside.notes{display:none !important}
   <div class="k">Why existing fixes don't work · How each one works</div>
   <h2>Every fix moves the call somewhere else first</h2>
   <style>
-    .mech { width:100%; border-collapse:separate; border-spacing:0 2px; font-size:15px; line-height:1.27; margin-top:-4px; }
-    .mech th { text-align:left; font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:4px 7px; border-bottom:2px solid var(--line); }
+    .mech { width:100%; border-collapse:separate; border-spacing:0 2px; font-size:13.5px; line-height:1.25; margin-top:-4px; }
+    .mech th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:4px 7px; border-bottom:2px solid var(--line); }
     .mech td { padding:5px 7px; vertical-align:top; }
     .mech td.n { font-weight:800; }
     .mech td.bad { color:#9B2C1F; background:#FBE9E5; box-shadow:inset 0 0 0 1.5px #D9826F; border-radius:4px; }
     .mech tr.prob td { padding:2px 7px 8px; border-bottom:1px solid var(--line); }
-    .mech .tag { display:inline-block; margin:0 6px 3px 0; padding:2px 9px; border-radius:999px; background:#FBE9E5; color:#9B2C1F; border:1.5px solid #D9826F; font-size:13.5px; }
+    .mech .tag { display:inline-block; margin:0 5px 3px 0; padding:1px 8px; border-radius:999px; background:#FBE9E5; color:#9B2C1F; border:1.5px solid #D9826F; font-size:12.5px; }
     .mech .tag b { font-weight:800; }
     .mech td.plabel { font-size:12px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#9B2C1F; padding-top:5px; }
     .mech td.plabel.good { color:#0F4935; }
@@ -569,27 +569,29 @@ aside.notes{display:none !important}
     .mech .tag.good { background:#E3F1EA; color:#0F4935; border-color:#7DB89B; }
     .mech tr.us2 td { border-bottom:none; }
     .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; padding:7px; }
+      .mech td.loopcol { border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; }
+    .mech th.loopcol { background:#E2F4F4; color:#14595A; border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; border-top:3px solid #6DB7B8; border-radius:6px 6px 0 0; }
   </style>
   <table class="mech">
-    <colgroup><col style="width:12%"><col style="width:13%"><col style="width:21%"><col style="width:24%"><col style="width:16%"><col style="width:14%"></colgroup>
-    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th><th>Cost (USD)</th></tr></thead>
+    <colgroup><col style="width:11%"><col style="width:11%"><col style="width:17%"><col style="width:20%"><col style="width:11%"><col style="width:16%"><col style="width:14%"></colgroup>
+    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th><th class="loopcol">🙋 Can the owner step in for one question?</th><th>Cost (USD)</th></tr></thead>
     <tbody>
-      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers the call</td><td class="bad">Forward to a Smith.ai number, or port your number (7–10 business days)</td><td class="bad">Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td>No. One set message; replies go to a number you choose</td><td class="bad">$300 for 30 calls</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="5"><span class="tag price"><b>💰 Price</b> $300 for 30 calls</span> <span class="tag num"><b>📞 Number</b> forward or port your line</span></td></tr>
-      <tr><td class="n">My AI Front Desk</td><td class="bad">An AI voice answers</td><td class="bad">Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td><td class="bad">$79–99 / month</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="5"><span class="tag price"><b>💰 Price</b> $79/mo needs annual billing, else $99</span> <span class="tag num"><b>📞 Number</b> forward every call to their number</span> <span class="tag loop"><b>🙋 Owner not in the loop</b> AI replies or you switch it off and type yourself</span></td></tr>
-      <tr><td class="n">Birdeye Receptionist</td><td class="bad">Takes a voicemail</td><td class="bad">Forward unanswered calls to a dedicated Birdeye number</td><td class="bad">One auto-reply text, only to mobile callers, from a Birdeye number</td><td class="bad">No. Staff carry on in the Birdeye inbox</td><td class="bad">Price only on a sales call</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="5"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> “usually takes a few weeks”</span> <span class="tag num"><b>📞 Number</b> forward to a Birdeye number</span> <span class="tag loop"><b>🙋 No AI chat</b> one auto-text, then wait for staff</span></td></tr>
-      <tr><td class="n">GoHighLevel</td><td class="bad">Rings a HighLevel number</td><td class="bad">Buy a HighLevel number, or port yours (2–4 weeks)</td><td class="bad">“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td class="bad">Not this feature. It sends one message</td><td class="bad">$97–497 / month + usage fees</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="5"><span class="tag price"><b>💰 Price</b> $97–497/mo + usage</span> <span class="tag onb"><b>🧱 Onboarding</b> port 2–4 weeks; US text registration 4–6 weeks</span> <span class="tag num"><b>📞 Number</b> new number or port</span> <span class="tag loop"><b>🙋 No AI chat</b> one canned text</span></td></tr>
-      <tr><td class="n">Podium</td><td class="bad">Rings your number, now on Podium</td><td class="bad">Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td><td class="bad">Price only on a sales call</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="5"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> onboarding manager; port 10–14 days after first call</span> <span class="tag num"><b>📞 Number</b> port your number to Podium</span> <span class="tag lock"><b>🔒 Lock-in</b> many reviews report 12-month contracts</span></td></tr>
-      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone. Nothing to forward or port</td><td>From the owner's own phone and SIM number</td><td>Yes. Asks the owner when it isn't sure</td><td>$5–25 / month (planned)</td></tr>
-      <tr class="prob us2"><td class="plabel good">What the owner gets</td><td colspan="5"><span class="tag good"><b>✅ Try it today</b> install the APK and go</span> <span class="tag good"><b>📞 Number</b> stays on the owner's phone</span> <span class="tag good"><b>🙋 Owner in the loop</b> AI asks the owner, then writes the reply</span> <span class="tag good"><b>💰 Price</b> $5–25/mo planned</span></td></tr>
+      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers</td><td class="bad">Forward to a Smith.ai number, or port your number (7–10 business days)</td><td class="bad">Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td class="bad">No. One set message</td><td class="loopcol">Calls can be transferred to you if you have a landline; not from a cell number</td><td class="bad">$300 for 30 calls</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $300 for 30 calls</span> <span class="tag num"><b>📞 Number</b> forward or port your line</span></td></tr>
+      <tr><td class="n">My AI Front Desk</td><td class="bad">An AI voice answers</td><td class="bad">Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td><td class="bad loopcol">No. AI replies, or you switch it off and type everything yourself</td><td class="bad">$99 / month</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $99/mo</span> <span class="tag num"><b>📞 Number</b> forward every call to their number</span> <span class="tag loop"><b>🙋 Owner not in the loop</b> can’t answer just one question for the AI</span></td></tr>
+      <tr><td class="n">Birdeye Receptionist</td><td class="bad">Takes a voicemail</td><td class="bad">Forward unanswered calls to a dedicated Birdeye number</td><td class="bad">One auto-reply text, only to mobile callers, from a Birdeye number</td><td class="bad">No. Staff carry on in the Birdeye inbox</td><td class="bad loopcol">No AI to guide; staff reply by hand</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> “usually takes a few weeks”</span> <span class="tag num"><b>📞 Number</b> forward to a Birdeye number</span> <span class="tag loop"><b>🙋 No AI chat</b> one auto-text, then wait for staff</span></td></tr>
+      <tr><td class="n">GoHighLevel</td><td class="bad">Rings a HighLevel number</td><td class="bad">Buy a HighLevel number, or port yours (2–4 weeks)</td><td class="bad">“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td class="bad">Not this feature. It sends one message</td><td class="bad loopcol">No. One canned text, then you reply yourself</td><td class="bad">$97–497 / month + usage fees</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $97–497/mo + usage</span> <span class="tag onb"><b>🧱 Onboarding</b> port 2–4 weeks; US text registration 4–6 weeks</span> <span class="tag num"><b>📞 Number</b> new number or port</span> <span class="tag loop"><b>🙋 No AI chat</b> one canned text</span></td></tr>
+      <tr><td class="n">Podium</td><td class="bad">Rings your number, now on Podium</td><td class="bad">Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td><td class="loopcol">Not described in their help pages</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> onboarding manager; port 10–14 days after first call</span> <span class="tag num"><b>📞 Number</b> port your number to Podium</span> <span class="tag lock"><b>🔒 Lock-in</b> many reviews report 12-month contracts</span></td></tr>
+      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone</td><td>From the owner's own phone and SIM number</td><td>Yes</td><td class="loopcol">Yes. AI asks the owner, then writes the reply</td><td>$5–25 / month (planned)</td></tr>
+      <tr class="prob us2"><td class="plabel good">What the owner gets</td><td colspan="6"><span class="tag good"><b>✅ Try it today</b></span> <span class="tag good"><b>📞 No new number</b></span> <span class="tag good"><b>🔓 Not tied to any number</b> no port, no forwarding</span> <span class="tag good"><b>🙋 Owner in the loop</b></span> <span class="tag good"><b>💰 $5–25/mo</b> planned</span></td></tr>
     </tbody>
   </table>
-  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com · support.birdeye.com · help.gohighlevel.com · podium.com + Podium knowledge base · prices from each pricing page, 2026-12-02 (same as the cost slide)</span><span>6b</span></div>
-  <aside class="notes">How do these tools work, and what goes wrong for the owner? I've tagged each problem. Price: Smith.ai is 300 dollars for 30 calls, GoHighLevel 97 to 497 a month, and Birdeye and Podium only give a price on a sales call. Onboarding: Birdeye says it usually takes a few weeks; GoHighLevel needs a port and text registration; Podium has an onboarding manager and the port happens 10 to 14 days later. Number: every one of them makes you forward or move your number. Lock-in: many Podium reviews talk about 12-month contracts. And only My AI Front Desk and Podium have an AI that actually chats by text, but the owner can't step in for one question, like a specific quote. With us, the owner installs the app today, keeps their number, and the AI asks the owner when it isn't sure.</aside>
+  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com · support.birdeye.com · help.gohighlevel.com · podium.com + Podium knowledge base · prices from each pricing page, 2026-12-02</span><span>6b</span></div>
+  <aside class="notes">How do these tools work, and what goes wrong for the owner? Each problem has a tag. Price: Smith.ai is 300 dollars for 30 calls, My AI Front Desk 99 a month, GoHighLevel 97 to 497, and Birdeye and Podium only give a price on a sales call. Onboarding: weeks of setup, porting and registration. Number: every one makes you forward your calls, buy a new number, or move yours. Lock-in: many Podium reviews talk about 12-month contracts. And look at this column: can the owner step in for just one question, like a specific quote? None of them do that. With us, the owner keeps their own number, there's no new number and nothing tied to one, and when the AI isn't sure, it asks the owner, and the owner answers in a few words.</aside>
 </section>
 
 <!-- 6c. Owner's shoes (Nicole 12-04) -->
@@ -599,7 +601,7 @@ aside.notes{display:none !important}
   <h2>Put yourself in a piano teacher's or a plumber's shoes</h2>
   <div class="row" style="gap:14px; align-items:stretch; margin-top:18px">
     <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📅</div><div style="font-size:22px; font-weight:800; margin:8px 0">1. Book a sales call</div><div style="font-size:19px; color:var(--m); line-height:1.45">Podium and Birdeye won't show a price until you talk to sales.</div></div>
-    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">🧾</div><div style="font-size:22px; font-weight:800; margin:8px 0">2. Get a quote, sign up</div><div style="font-size:19px; color:var(--m); line-height:1.45">Monthly bills of $79 to $497. Podium reviews often mention a 12-month contract.</div></div>
+    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">🧾</div><div style="font-size:22px; font-weight:800; margin:8px 0">2. Get a quote, sign up</div><div style="font-size:19px; color:var(--m); line-height:1.45">Monthly bills of $99 to $497. Podium reviews often mention a 12-month contract.</div></div>
     <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📞</div><div style="font-size:22px; font-weight:800; margin:8px 0">3. Hand over your number</div><div style="font-size:19px; color:var(--m); line-height:1.45">Forward every call to their number, or port it out: 7–10 business days to 4 weeks.</div></div>
     <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">⏳</div><div style="font-size:22px; font-weight:800; margin:8px 0">4. Wait, then set it up</div><div style="font-size:19px; color:var(--m); line-height:1.45">Onboarding calls, carrier text registration, scripts and settings to learn.</div></div>
   </div>
@@ -795,7 +797,7 @@ aside.notes{display:none !important}
       </svg>
       <div style="display:flex; flex-direction:column; gap:12px; margin-top:6px">
         <div class="bubble" style="font-size:21px"><b>Smith.ai human receptionists: $300 for 30 calls</b>, about $10 a call</div>
-        <div class="bubble" style="font-size:21px"><b>My AI Front Desk (AI voice): "starts at $99/mo"</b>, or $79/mo billed annually</div>
+        <div class="bubble" style="font-size:21px"><b>My AI Front Desk (AI voice): "starts at $99/mo"</b></div>
       </div>
     </div>
     <div class="card" style="flex:1; background:#E3F4EA; border-color:#B9DCC8">
