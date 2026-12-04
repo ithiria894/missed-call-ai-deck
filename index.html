@@ -546,105 +546,6 @@ aside.notes{display:none !important}
   <aside class="notes">Why not buy a fix? A receptionist is about 1,500 a month. Smith.ai is 300 for 30 calls. A massage therapist said 50 to 100 a month is her limit.</aside>
 </section>
 
-<!-- 6b. How each fix works -->
-<section class="slide">
-  <div class="k">Why existing fixes don't work · How each one works</div>
-  <h2>Every fix moves the call somewhere else first</h2>
-  <style>
-    .mech { width:100%; border-collapse:separate; border-spacing:0 2px; font-size:13.5px; line-height:1.25; margin-top:-4px; }
-    .mech th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:4px 7px; border-bottom:2px solid var(--line); }
-    .mech td { padding:5px 7px; vertical-align:top; }
-    .mech td.n { font-weight:800; }
-    .mech td.bad { color:#9B2C1F; background:#FBE9E5; box-shadow:inset 0 0 0 1.5px #D9826F; border-radius:4px; }
-    .mech tr.prob td { padding:2px 7px 8px; border-bottom:1px solid var(--line); }
-    .mech .tag { display:inline-block; margin:0 5px 3px 0; padding:1px 8px; border-radius:999px; background:#FBE9E5; color:#9B2C1F; border:1.5px solid #D9826F; font-size:12.5px; }
-    .mech .tag b { font-weight:800; }
-    .mech td.plabel { font-size:12px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#9B2C1F; padding-top:5px; }
-    .mech td.plabel.good { color:#0F4935; }
-    .mech .tag.price { background:#FFF1D6; color:#7A4B00; border-color:#E0A93B; }
-    .mech .tag.onb { background:#EFE7FB; color:#4B2A85; border-color:#9C7FD6; }
-    .mech .tag.num { background:#E3EEFB; color:#1B4B86; border-color:#78A3DA; }
-    .mech .tag.lock { background:#FBE3E3; color:#8A1C1C; border-color:#D77474; }
-    .mech .tag.loop { background:#E2F4F4; color:#14595A; border-color:#6DB7B8; }
-    .mech .tag.good { background:#E3F1EA; color:#0F4935; border-color:#7DB89B; }
-    .mech tr.us2 td { border-bottom:none; }
-    .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; padding:7px; }
-      .mech td.loopcol { border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; }
-    .mech th.loopcol { background:#E2F4F4; color:#14595A; border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; border-top:3px solid #6DB7B8; border-radius:6px 6px 0 0; }
-  </style>
-  <table class="mech">
-    <colgroup><col style="width:11%"><col style="width:11%"><col style="width:17%"><col style="width:20%"><col style="width:11%"><col style="width:16%"><col style="width:14%"></colgroup>
-    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th><th class="loopcol">🙋 Can the owner step in for one question?</th><th>Cost (USD)</th></tr></thead>
-    <tbody>
-      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers</td><td class="bad">Forward to a Smith.ai number, or port your number (7–10 business days)</td><td class="bad">Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td class="bad">No. One set message</td><td class="loopcol">Calls can be transferred to you if you have a landline; not from a cell number</td><td class="bad">$300 for 30 calls</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $300 for 30 calls</span> <span class="tag num"><b>📞 Number</b> forward or port your line</span></td></tr>
-      <tr><td class="n">My AI Front Desk</td><td class="bad">An AI voice answers</td><td class="bad">Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td><td class="bad loopcol">No. AI replies, or you switch it off and type everything yourself</td><td class="bad">$99 / month</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $99/mo</span> <span class="tag num"><b>📞 Number</b> forward every call to their number</span> <span class="tag loop"><b>🙋 Owner not in the loop</b> can’t answer just one question for the AI</span></td></tr>
-      <tr><td class="n">Birdeye Receptionist</td><td class="bad">Takes a voicemail</td><td class="bad">Forward unanswered calls to a dedicated Birdeye number</td><td class="bad">One auto-reply text, only to mobile callers, from a Birdeye number</td><td class="bad">No. Staff carry on in the Birdeye inbox</td><td class="bad loopcol">No AI to guide; staff reply by hand</td><td class="bad">Price only on a sales call</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> “usually takes a few weeks”</span> <span class="tag num"><b>📞 Number</b> forward to a Birdeye number</span> <span class="tag loop"><b>🙋 No AI chat</b> one auto-text, then wait for staff</span></td></tr>
-      <tr><td class="n">GoHighLevel</td><td class="bad">Rings a HighLevel number</td><td class="bad">Buy a HighLevel number, or port yours (2–4 weeks)</td><td class="bad">“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td class="bad">Not this feature. It sends one message</td><td class="bad loopcol">No. One canned text, then you reply yourself</td><td class="bad">$97–497 / month + usage fees</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $97–497/mo + usage</span> <span class="tag onb"><b>🧱 Onboarding</b> port 2–4 weeks; US text registration 4–6 weeks</span> <span class="tag num"><b>📞 Number</b> new number or port</span> <span class="tag loop"><b>🙋 No AI chat</b> one canned text</span></td></tr>
-      <tr><td class="n">Podium</td><td class="bad">Rings your number, now on Podium</td><td class="bad">Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td><td class="loopcol">Not described in their help pages</td><td class="bad">Price only on a sales call</td></tr>
-      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> onboarding manager; port 10–14 days after first call</span> <span class="tag num"><b>📞 Number</b> port your number to Podium</span> <span class="tag lock"><b>🔒 Lock-in</b> reviews: 12-month contracts that auto-renew</span> <span class="tag num"><b>📞 Number held</b> review: “They took our number under contract and wont let go of it”</span> <span class="tag price"><b>💰 Price</b> review: “3x that of the next competitor”</span></td></tr>
-      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone</td><td>From the owner's own phone and SIM number</td><td>Yes</td><td class="loopcol">Yes. AI asks the owner, then writes the reply</td><td>$5–25 / month (planned)</td></tr>
-      <tr class="prob us2"><td class="plabel good">What the owner gets</td><td colspan="6"><span class="tag good"><b>✅ Try it today</b></span> <span class="tag good"><b>📞 No new number</b></span> <span class="tag good"><b>🔓 Not tied to any number</b> no port, no forwarding</span> <span class="tag good"><b>🙋 Owner in the loop</b></span> <span class="tag good"><b>💰 $5–25/mo</b> planned</span></td></tr>
-    </tbody>
-  </table>
-  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com · support.birdeye.com · help.gohighlevel.com · podium.com + Podium knowledge base · prices from each pricing page, 2026-12-02</span><span>6b</span></div>
-  <aside class="notes">How do these tools work, and what goes wrong for the owner? Each problem has a tag. Price: Smith.ai is 300 dollars for 30 calls, My AI Front Desk 99 a month, GoHighLevel 97 to 497, and Birdeye and Podium only give a price on a sales call. Onboarding: weeks of setup, porting and registration. Number: every one makes you forward your calls, buy a new number, or move yours. Lock-in: many Podium reviews talk about 12-month contracts that auto-renew, one owner says Podium held on to their number until the contract ended, and another says it cost three times the next competitor. And look at this column: can the owner step in for just one question, like a specific quote? None of them do that. With us, the owner keeps their own number, there's no new number and nothing tied to one, and when the AI isn't sure, it asks the owner, and the owner answers in a few words.</aside>
-</section>
-
-<!-- 6c. Owner's shoes (Nicole 12-04) -->
-<section class="slide">
-  <style>.chip-s{display:inline-block;padding:1px 10px;margin-right:6px;border-radius:999px;border:1.5px solid;font-weight:800;font-size:16px}</style>
-  <div class="k">Why existing fixes don't work · From the owner's side</div>
-  <h2>Put yourself in a piano teacher's or a plumber's shoes</h2>
-  <div class="row" style="gap:14px; align-items:stretch; margin-top:18px">
-    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📅</div><div style="font-size:22px; font-weight:800; margin:8px 0">1. Book a sales call</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price friction</span></div><div><span class="chip-s" style="background:#E2F4F4;color:#14595A;border-color:#6DB7B8">❓ Uncertainty: no price up front</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Podium and Birdeye won't show a price until you talk to sales.</div></div>
-    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">🧾</div><div style="font-size:22px; font-weight:800; margin:8px 0">2. Get a quote, sign up</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price friction</span></div><div><span class="chip-s" style="background:#FBE3E3;color:#8A1C1C;border-color:#D77474">🔒 Lock-in friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Monthly bills of $99 to $497. Podium reviews: 12-month contracts that auto-renew, and one owner says Podium kept their number until the contract ended.</div></div>
-    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📞</div><div style="font-size:22px; font-weight:800; margin:8px 0">3. Hand over your number</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#E3EEFB;color:#1B4B86;border-color:#78A3DA">📞 Number friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Forward every call to their number, or port it out: 7–10 business days to 4 weeks.</div></div>
-    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">⏳</div><div style="font-size:22px; font-weight:800; margin:8px 0">4. Wait, then set it up</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#EFE7FB;color:#4B2A85;border-color:#9C7FD6">🧱 Onboarding friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Onboarding calls, carrier text registration, scripts and settings to learn.</div></div>
-  </div>
-  <div class="row" style="gap:24px; margin-top:22px; align-items:stretch">
-    <div class="card" style="flex:1.3; padding:22px 26px; background:#FBE9E5; border-color:#D9826F"><div style="font-size:24px; font-weight:800; color:#9B2C1F">Every step is friction. Together, a small business owner is very unlikely to go through all of them.</div><div style="font-size:20px; color:#5A2A22; margin-top:8px; line-height:1.45">Weeks of work, money and guesswork before the first AI reply. These tools are built for businesses with an office manager, not a one-person business busy on the job all day.</div></div>
-    <div class="card" style="flex:1.2; padding:22px 26px; background:#E3F1EA; border-color:#7DB89B"><div style="font-size:24px; font-weight:800; color:#0F4935">An app on the owner's phone removes them</div>
-      <div style="font-size:19px; color:#0F4935; margin-top:10px; line-height:1.55">
-        <span class="chip-s" style="background:#EFE7FB;color:#4B2A85;border-color:#9C7FD6">🧱 Onboarding</span> install the app, no calls, no port<br>
-        <span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price</span> $5–25 a month planned, no sales call<br>
-        <span class="chip-s" style="background:#E2F4F4;color:#14595A;border-color:#6DB7B8">❓ Uncertainty</span> try it today; nothing to undo if it doesn't fit<br>
-        <span class="chip-s" style="background:#E3EEFB;color:#1B4B86;border-color:#78A3DA">📞 Number</span> keep your own number, no new number</div></div>
-  </div>
-  <div class="foot"><span>Steps and times from the vendors' own pages and the comparison on the previous slide (read 2026-12-02 and 2026-12-04); contract mentions from Podium reviews on Capterra</span><span>6c</span></div>
-  <aside class="notes">Now put yourself in the owner's shoes. You're a piano teacher, or a plumber. To get one of these tools, first you book a sales call, because Podium and Birdeye won't show a price. Then you get a quote and sign up, sometimes for a year. Then you hand over your number: forward it, or port it out and wait one to four weeks. Then you learn how to set it all up. Every one of these steps is friction: price, lock-in, your number, and onboarding. Put together, a small business owner is very unlikely to go through all of them. It's weeks of work, money and guesswork before the first AI reply. These tools are built for businesses with an office manager. A one-person business is unlikely to do all that. An app on the owner's own phone removes these problems: onboarding, because you just install it; price, because we plan 5 to 25 dollars a month with no sales call; uncertainty, because you can try it today and there's nothing to undo if it doesn't fit; and your number, because you keep it and don't need a new one.</aside>
-</section>
-
-<!-- 6d. Our app, in the middle (Nicole 12-04: screenshots throughout) -->
-<section class="slide">
-  <div class="k">What we built · In the app</div>
-  <h2>Sorted leads, with the owner in the loop</h2>
-  <div class="row" style="gap:28px; align-items:flex-start; margin-top:14px">
-    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-9s.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">Leads sorted for the owner</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Urgent, Booking and Warm tags, so the owner knows who to call first.</div></div>
-    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-19s-lead-urgent.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">The AI did the intake</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">The customer texted from a missed call; the AI collected the job and a callback time.</div></div>
-    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-23s-owner-draft.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">Owner in the loop</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">The owner types a few words in any language. The AI drafts the reply in the business’s tone.</div></div>
-  </div>
-  <div class="foot"><span>Screens from the Android app (demo build, made-up data), recorded 2026-12-02</span><span>6d</span></div>
-  <aside class="notes">Here's what that looks like in our app. On the home screen, missed callers are sorted: urgent, booking, warm, so the owner knows who to call first. Open one, and the AI has already collected the job and a good callback time. And this is the human-in-the-loop part: the owner types a few words, in any language, and the AI drafts the full reply in the business's tone. The owner stays in control, without typing the whole message.</aside>
-</section>
-
-<!-- 6e. Our onboarding (Nicole 12-04) -->
-<section class="slide">
-  <div class="k">What we built · Onboarding</div>
-  <h2>Onboarding in four steps, on the owner's own phone</h2>
-  <div class="row" style="gap:16px; align-items:stretch; margin-top:4px">
-    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">1</div><div style="font-size:22px; font-weight:800; margin-top:6px">Install the app</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Android APK on the phone the owner already uses. Same number.</div><div style="font-size:150px; margin-top:70px">📲</div><div style="font-size:20px; color:#0F4935; font-weight:800; line-height:1.4; background:#E3F1EA; border-radius:8px; padding:10px 12px; margin-top:6px">No sales call, no port, no new number. The owner can set it up alone.</div></div>
-    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">2</div><div style="font-size:22px; font-weight:800; margin-top:6px">Upload what you know</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Price list, FAQ, files or links. It becomes the AI’s business memory.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-33s.png" style="width:100%"></div></div>
-    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">3</div><div style="font-size:22px; font-weight:800; margin-top:6px">Practice with Amy</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Try conversations and fix answers before any customer sees them.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-4s-off-duty.png" style="width:100%"></div></div>
-    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">4</div><div style="font-size:22px; font-weight:800; margin-top:6px">Put Amy on duty</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">One tap. From now on, missed callers get a text back.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-9s.png" style="width:100%"></div></div>
-  </div>
-  <div class="foot"><span>Screens from the Android app (demo build, made-up data), recorded 2026-12-02</span><span>6e</span></div>
-  <aside class="notes">And here's our onboarding, in four steps. One: install the app on the phone you already use. Same number. Two: upload what you know, your price list, FAQ, files or links. That becomes the AI's business memory. Three: practice with Amy, and fix any answer before a customer sees it. Four: tap to put Amy on duty. No sales call, no port, no new number. The owner can do it alone.</aside>
-</section>
-
 <!-- 7. Switching -->
 <section class="slide">
   <div class="k">Why existing fixes don't work · 2. Switching</div>
@@ -754,6 +655,97 @@ aside.notes{display:none !important}
   <aside class="notes">(Skip if short on time.) Customers notice. A Podium customer complained the texts came from random numbers.</aside>
 </section>
 
+<!-- 7a. Onboarding: big platforms vs us -->
+<section class="slide">
+  <div class="k">Why existing fixes don't work · 4. Getting started</div>
+  <h2>The big platforms take weeks to go live</h2>
+  <svg viewBox="0 0 1440 600" width="1440" height="600" aria-label="Timeline: Podium about 2 weeks, Numa 2-3 weeks, Birdeye up to 6 weeks, GoHighLevel up to 6 weeks; Missed Call AI starts on the owner's own phone.">
+    <g font-family="DeckBody" fill="#1D1B18">
+      <line x1="330" y1="40" x2="330" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="330" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">0 wk</text><line x1="480" y1="40" x2="480" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="480" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">1 wk</text><line x1="630" y1="40" x2="630" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="630" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">2 wk</text><line x1="780" y1="40" x2="780" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="780" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">3 wk</text><line x1="930" y1="40" x2="930" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="930" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">4 wk</text><line x1="1080" y1="40" x2="1080" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="1080" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">5 wk</text><line x1="1230" y1="40" x2="1230" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="1230" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">6 wk</text>
+      <text x="310" y="85" text-anchor="end" font-size="24" font-weight="800">Podium</text><rect x="330" y="60" width="300" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="122" font-size="17" fill="#5F5A53">"Most shops are fully live in about two weeks." Port date "usually 10-14 days" after the first onboarding call.</text><text x="310" y="185" text-anchor="end" font-size="24" font-weight="800">Numa</text><rect x="630" y="160" width="150" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="160" width="300" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="222" font-size="17" fill="#5F5A53">"Most dealerships go live in 2-3 weeks." Porting "typically takes 1-3 weeks."</text><text x="310" y="285" text-anchor="end" font-size="24" font-weight="800">Birdeye</text><rect x="780" y="260" width="450" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="260" width="450" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="322" font-size="17" fill="#5F5A53">Onboarding "usually takes a few weeks." Texting registration: "up to 3 to 6 weeks."</text><text x="310" y="385" text-anchor="end" font-size="24" font-weight="800">GoHighLevel</text><rect x="930" y="360" width="300" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="360" width="600" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="422" font-size="17" fill="#5F5A53">Porting "between two and four weeks." Number registration for texting "takes 4–6 weeks."</text>
+      <rect x="0" y="452" width="1440" height="96" rx="12" fill="#E3F0E8"/>
+      <text x="310" y="492" text-anchor="end" font-size="24" font-weight="800" fill="#165B43">Missed Call AI</text>
+      <circle cx="330" cy="485" r="14" fill="#165B43"/>
+      <text x="362" y="483" font-size="21" font-weight="800" fill="#165B43">Install the app, allow calls and texts, tell it about the business.</text>
+      <text x="362" y="518" font-size="19" fill="#0F4935">Same phone, same number. Nothing to port, no new number, no onboarding team.</text>
+    </g>
+  </svg>
+  <div class="foot"><span>Vendors' own pages, read 2026-12-02: homeservices.podium.com/resources/faq · podium.my.site.com Podium-Phones-FAQs · numa.com · help.numa.com/en/articles/4645299 · birdeye.com/blog/from-setup-to-success-birdeye-onboarding · support.birdeye.com/en/articles/12654763 · help.gohighlevel.com articles 48001211919 + 155000007411 · Dark bar = shortest stated time, light = longest</span><span>7 / 15</span></div>
+  <aside class="notes">The big platforms take weeks to go live. With us, the owner installs the app on the phone they already have. Same number, nothing to port.</aside>
+</section>
+
+<!-- 6b. How each fix works -->
+<section class="slide">
+  <div class="k">Why existing fixes don't work · How each one works</div>
+  <h2>Every fix moves the call somewhere else first</h2>
+  <style>
+    .mech { width:100%; border-collapse:separate; border-spacing:0 2px; font-size:13.5px; line-height:1.25; margin-top:-4px; }
+    .mech th { text-align:left; font-size:11px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:4px 7px; border-bottom:2px solid var(--line); }
+    .mech td { padding:5px 7px; vertical-align:top; }
+    .mech td.n { font-weight:800; }
+    .mech td.bad { color:#9B2C1F; background:#FBE9E5; box-shadow:inset 0 0 0 1.5px #D9826F; border-radius:4px; }
+    .mech tr.prob td { padding:2px 7px 8px; border-bottom:1px solid var(--line); }
+    .mech .tag { display:inline-block; margin:0 5px 3px 0; padding:1px 8px; border-radius:999px; background:#FBE9E5; color:#9B2C1F; border:1.5px solid #D9826F; font-size:12.5px; }
+    .mech .tag b { font-weight:800; }
+    .mech td.plabel { font-size:12px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#9B2C1F; padding-top:5px; }
+    .mech td.plabel.good { color:#0F4935; }
+    .mech .tag.price { background:#FFF1D6; color:#7A4B00; border-color:#E0A93B; }
+    .mech .tag.onb { background:#EFE7FB; color:#4B2A85; border-color:#9C7FD6; }
+    .mech .tag.num { background:#E3EEFB; color:#1B4B86; border-color:#78A3DA; }
+    .mech .tag.lock { background:#FBE3E3; color:#8A1C1C; border-color:#D77474; }
+    .mech .tag.loop { background:#E2F4F4; color:#14595A; border-color:#6DB7B8; }
+    .mech .tag.good { background:#E3F1EA; color:#0F4935; border-color:#7DB89B; }
+    .mech tr.us2 td { border-bottom:none; }
+    .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; padding:7px; }
+      .mech td.loopcol { border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; }
+    .mech th.loopcol { background:#E2F4F4; color:#14595A; border-left:3px solid #6DB7B8; border-right:3px solid #6DB7B8; border-top:3px solid #6DB7B8; border-radius:6px 6px 0 0; }
+  </style>
+  <table class="mech">
+    <colgroup><col style="width:11%"><col style="width:11%"><col style="width:17%"><col style="width:20%"><col style="width:11%"><col style="width:16%"><col style="width:14%"></colgroup>
+    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th><th class="loopcol">🙋 Can the owner step in for one question?</th><th>Cost (USD)</th></tr></thead>
+    <tbody>
+      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers</td><td class="bad">Forward to a Smith.ai number, or port your number (7–10 business days)</td><td class="bad">Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td class="bad">No. One set message</td><td class="loopcol">Calls can be transferred to you if you have a landline; not from a cell number</td><td class="bad">$300 for 30 calls</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $300 for 30 calls</span> <span class="tag num"><b>📞 Number</b> forward or port your line</span></td></tr>
+      <tr><td class="n">My AI Front Desk</td><td class="bad">An AI voice answers</td><td class="bad">Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td><td class="bad loopcol">No. AI replies, or you switch it off and type everything yourself</td><td class="bad">$99 / month</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $99/mo</span> <span class="tag num"><b>📞 Number</b> forward every call to their number</span> <span class="tag loop"><b>🙋 Owner not in the loop</b> can’t answer just one question for the AI</span></td></tr>
+      <tr><td class="n">Birdeye Receptionist</td><td class="bad">Takes a voicemail</td><td class="bad">Forward unanswered calls to a dedicated Birdeye number</td><td class="bad">One auto-reply text, only to mobile callers, from a Birdeye number</td><td class="bad">No. Staff carry on in the Birdeye inbox</td><td class="bad loopcol">No AI to guide; staff reply by hand</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> “usually takes a few weeks”</span> <span class="tag num"><b>📞 Number</b> forward to a Birdeye number</span> <span class="tag loop"><b>🙋 No AI chat</b> one auto-text, then wait for staff</span></td></tr>
+      <tr><td class="n">GoHighLevel</td><td class="bad">Rings a HighLevel number</td><td class="bad">Buy a HighLevel number, or port yours (2–4 weeks)</td><td class="bad">“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td class="bad">Not this feature. It sends one message</td><td class="bad loopcol">No. One canned text, then you reply yourself</td><td class="bad">$97–497 / month + usage fees</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> $97–497/mo + usage</span> <span class="tag onb"><b>🧱 Onboarding</b> port 2–4 weeks; US text registration 4–6 weeks</span> <span class="tag num"><b>📞 Number</b> new number or port</span> <span class="tag loop"><b>🙋 No AI chat</b> one canned text</span></td></tr>
+      <tr><td class="n">Podium</td><td class="bad">Rings your number, now on Podium</td><td class="bad">Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td><td class="loopcol">Not described in their help pages</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td class="plabel">Problem for the owner</td><td colspan="6"><span class="tag price"><b>💰 Price</b> sales call only</span> <span class="tag onb"><b>🧱 Onboarding</b> onboarding manager; port 10–14 days after first call</span> <span class="tag num"><b>📞 Number</b> port your number to Podium</span> <span class="tag lock"><b>🔒 Lock-in</b> reviews: 12-month contracts that auto-renew</span> <span class="tag num"><b>📞 Number held</b> review: “They took our number under contract and wont let go of it”</span> <span class="tag price"><b>💰 Price</b> review: “3x that of the next competitor”</span></td></tr>
+      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone</td><td>From the owner's own phone and SIM number</td><td>Yes</td><td class="loopcol">Yes. AI asks the owner, then writes the reply</td><td>$5–25 / month (planned)</td></tr>
+      <tr class="prob us2"><td class="plabel good">What the owner gets</td><td colspan="6"><span class="tag good"><b>✅ Try it today</b></span> <span class="tag good"><b>📞 No new number</b></span> <span class="tag good"><b>🔓 Not tied to any number</b> no port, no forwarding</span> <span class="tag good"><b>🙋 Owner in the loop</b></span> <span class="tag good"><b>💰 $5–25/mo</b> planned</span></td></tr>
+    </tbody>
+  </table>
+  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com · support.birdeye.com · help.gohighlevel.com · podium.com + Podium knowledge base · prices from each pricing page, 2026-12-02</span><span>6b</span></div>
+  <aside class="notes">How do these tools work, and what goes wrong for the owner? Each problem has a tag. Price: Smith.ai is 300 dollars for 30 calls, My AI Front Desk 99 a month, GoHighLevel 97 to 497, and Birdeye and Podium only give a price on a sales call. Onboarding: weeks of setup, porting and registration. Number: every one makes you forward your calls, buy a new number, or move yours. Lock-in: many Podium reviews talk about 12-month contracts that auto-renew, one owner says Podium held on to their number until the contract ended, and another says it cost three times the next competitor. And look at this column: can the owner step in for just one question, like a specific quote? None of them do that. With us, the owner keeps their own number, there's no new number and nothing tied to one, and when the AI isn't sure, it asks the owner, and the owner answers in a few words.</aside>
+</section>
+
+<!-- 6c. Owner's shoes (Nicole 12-04) -->
+<section class="slide">
+  <style>.chip-s{display:inline-block;padding:1px 10px;margin-right:6px;border-radius:999px;border:1.5px solid;font-weight:800;font-size:16px}</style>
+  <div class="k">Why existing fixes don't work · From the owner's side</div>
+  <h2>Put yourself in a piano teacher's or a plumber's shoes</h2>
+  <div class="row" style="gap:14px; align-items:stretch; margin-top:18px">
+    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📅</div><div style="font-size:22px; font-weight:800; margin:8px 0">1. Book a sales call</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price friction</span></div><div><span class="chip-s" style="background:#E2F4F4;color:#14595A;border-color:#6DB7B8">❓ Uncertainty: no price up front</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Podium and Birdeye won't show a price until you talk to sales.</div></div>
+    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">🧾</div><div style="font-size:22px; font-weight:800; margin:8px 0">2. Get a quote, sign up</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price friction</span></div><div><span class="chip-s" style="background:#FBE3E3;color:#8A1C1C;border-color:#D77474">🔒 Lock-in friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Monthly bills of $99 to $497. Podium reviews: 12-month contracts that auto-renew, and one owner says Podium kept their number until the contract ended.</div></div>
+    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">📞</div><div style="font-size:22px; font-weight:800; margin:8px 0">3. Hand over your number</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#E3EEFB;color:#1B4B86;border-color:#78A3DA">📞 Number friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Forward every call to their number, or port it out: 7–10 business days to 4 weeks.</div></div>
+    <div class="card" style="flex:1; padding:20px"><div style="font-size:40px">⏳</div><div style="font-size:22px; font-weight:800; margin:8px 0">4. Wait, then set it up</div><div style="display:flex;flex-direction:column;gap:5px;margin-bottom:8px"><div><span class="chip-s" style="background:#EFE7FB;color:#4B2A85;border-color:#9C7FD6">🧱 Onboarding friction</span></div></div><div style="font-size:19px; color:var(--m); line-height:1.45">Onboarding calls, carrier text registration, scripts and settings to learn.</div></div>
+  </div>
+  <div class="row" style="gap:24px; margin-top:22px; align-items:stretch">
+    <div class="card" style="flex:1.3; padding:22px 26px; background:#FBE9E5; border-color:#D9826F"><div style="font-size:24px; font-weight:800; color:#9B2C1F">Every step is friction. Together, a small business owner is very unlikely to go through all of them.</div><div style="font-size:20px; color:#5A2A22; margin-top:8px; line-height:1.45">Weeks of work, money and guesswork before the first AI reply. These tools are built for businesses with an office manager, not a one-person business busy on the job all day.</div></div>
+    <div class="card" style="flex:1.2; padding:22px 26px; background:#E3F1EA; border-color:#7DB89B"><div style="font-size:24px; font-weight:800; color:#0F4935">An app on the owner's phone removes them</div>
+      <div style="font-size:19px; color:#0F4935; margin-top:10px; line-height:1.55">
+        <span class="chip-s" style="background:#EFE7FB;color:#4B2A85;border-color:#9C7FD6">🧱 Onboarding</span> install the app, no calls, no port<br>
+        <span class="chip-s" style="background:#FFF1D6;color:#7A4B00;border-color:#E0A93B">💰 Price</span> $5–25 a month planned, no sales call<br>
+        <span class="chip-s" style="background:#E2F4F4;color:#14595A;border-color:#6DB7B8">❓ Uncertainty</span> try it today; nothing to undo if it doesn't fit<br>
+        <span class="chip-s" style="background:#E3EEFB;color:#1B4B86;border-color:#78A3DA">📞 Number</span> keep your own number, no new number</div></div>
+  </div>
+  <div class="foot"><span>Steps and times from the vendors' own pages and the comparison on the previous slide (read 2026-12-02 and 2026-12-04); contract mentions from Podium reviews on Capterra</span><span>6c</span></div>
+  <aside class="notes">Now put yourself in the owner's shoes. You're a piano teacher, or a plumber. To get one of these tools, first you book a sales call, because Podium and Birdeye won't show a price. Then you get a quote and sign up, sometimes for a year. Then you hand over your number: forward it, or port it out and wait one to four weeks. Then you learn how to set it all up. Every one of these steps is friction: price, lock-in, your number, and onboarding. Put together, a small business owner is very unlikely to go through all of them. It's weeks of work, money and guesswork before the first AI reply. These tools are built for businesses with an office manager. A one-person business is unlikely to do all that. An app on the owner's own phone removes these problems: onboarding, because you just install it; price, because we plan 5 to 25 dollars a month with no sales call; uncertainty, because you can try it today and there's nothing to undo if it doesn't fit; and your number, because you keep it and don't need a new one.</aside>
+</section>
+
 <!-- 8. Gap matrix -->
 <section class="slide">
   <div class="k">The gap</div>
@@ -786,23 +778,31 @@ aside.notes{display:none !important}
   <aside class="notes">So the big tools don&#x27;t do both: a real AI conversation, from the owner&#x27;s own number. That needs a native Android app. A cloud company can&#x27;t do it from its servers.</aside>
 </section>
 
-<!-- 7a. Onboarding: big platforms vs us -->
+<!-- 6d. Our app, in the middle (Nicole 12-04: screenshots throughout) -->
 <section class="slide">
-  <div class="k">Why existing fixes don't work · 4. Getting started</div>
-  <h2>The big platforms take weeks to go live</h2>
-  <svg viewBox="0 0 1440 600" width="1440" height="600" aria-label="Timeline: Podium about 2 weeks, Numa 2-3 weeks, Birdeye up to 6 weeks, GoHighLevel up to 6 weeks; Missed Call AI starts on the owner's own phone.">
-    <g font-family="DeckBody" fill="#1D1B18">
-      <line x1="330" y1="40" x2="330" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="330" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">0 wk</text><line x1="480" y1="40" x2="480" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="480" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">1 wk</text><line x1="630" y1="40" x2="630" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="630" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">2 wk</text><line x1="780" y1="40" x2="780" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="780" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">3 wk</text><line x1="930" y1="40" x2="930" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="930" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">4 wk</text><line x1="1080" y1="40" x2="1080" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="1080" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">5 wk</text><line x1="1230" y1="40" x2="1230" y2="540" stroke="#D0C8BE" stroke-width="1"/><text x="1230" y="566" text-anchor="middle" font-size="16" fill="#5F5A53">6 wk</text>
-      <text x="310" y="85" text-anchor="end" font-size="24" font-weight="800">Podium</text><rect x="330" y="60" width="300" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="122" font-size="17" fill="#5F5A53">"Most shops are fully live in about two weeks." Port date "usually 10-14 days" after the first onboarding call.</text><text x="310" y="185" text-anchor="end" font-size="24" font-weight="800">Numa</text><rect x="630" y="160" width="150" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="160" width="300" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="222" font-size="17" fill="#5F5A53">"Most dealerships go live in 2-3 weeks." Porting "typically takes 1-3 weeks."</text><text x="310" y="285" text-anchor="end" font-size="24" font-weight="800">Birdeye</text><rect x="780" y="260" width="450" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="260" width="450" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="322" font-size="17" fill="#5F5A53">Onboarding "usually takes a few weeks." Texting registration: "up to 3 to 6 weeks."</text><text x="310" y="385" text-anchor="end" font-size="24" font-weight="800">GoHighLevel</text><rect x="930" y="360" width="300" height="34" rx="8" fill="#E57E73" opacity="1"/><rect x="330" y="360" width="600" height="34" rx="8" fill="#C0392B" opacity="1"/><text x="330" y="422" font-size="17" fill="#5F5A53">Porting "between two and four weeks." Number registration for texting "takes 4–6 weeks."</text>
-      <rect x="0" y="452" width="1440" height="96" rx="12" fill="#E3F0E8"/>
-      <text x="310" y="492" text-anchor="end" font-size="24" font-weight="800" fill="#165B43">Missed Call AI</text>
-      <circle cx="330" cy="485" r="14" fill="#165B43"/>
-      <text x="362" y="483" font-size="21" font-weight="800" fill="#165B43">Install the app, allow calls and texts, tell it about the business.</text>
-      <text x="362" y="518" font-size="19" fill="#0F4935">Same phone, same number. Nothing to port, no new number, no onboarding team.</text>
-    </g>
-  </svg>
-  <div class="foot"><span>Vendors' own pages, read 2026-12-02: homeservices.podium.com/resources/faq · podium.my.site.com Podium-Phones-FAQs · numa.com · help.numa.com/en/articles/4645299 · birdeye.com/blog/from-setup-to-success-birdeye-onboarding · support.birdeye.com/en/articles/12654763 · help.gohighlevel.com articles 48001211919 + 155000007411 · Dark bar = shortest stated time, light = longest</span><span>7 / 15</span></div>
-  <aside class="notes">The big platforms take weeks to go live. With us, the owner installs the app on the phone they already have. Same number, nothing to port.</aside>
+  <div class="k">What we built · In the app</div>
+  <h2>Sorted leads, with the owner in the loop</h2>
+  <div class="row" style="gap:28px; align-items:flex-start; margin-top:14px">
+    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-9s.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">Leads sorted for the owner</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Urgent, Booking and Warm tags, so the owner knows who to call first.</div></div>
+    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-19s-lead-urgent.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">The AI did the intake</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">The customer texted from a missed call; the AI collected the job and a callback time.</div></div>
+    <div style="text-align:center; flex:1"><div style="border:8px solid #1D1B18; border-radius:28px; overflow:hidden; width:250px; height:520px; margin:0 auto; background:#fff"><img src="img/frame-23s-owner-draft.png" style="width:100%"></div><div style="font-size:21px; font-weight:800; margin-top:12px">Owner in the loop</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">The owner types a few words in any language. The AI drafts the reply in the business’s tone.</div></div>
+  </div>
+  <div class="foot"><span>Screens from the Android app (demo build, made-up data), recorded 2026-12-02</span><span>6d</span></div>
+  <aside class="notes">Here's what that looks like in our app. On the home screen, missed callers are sorted: urgent, booking, warm, so the owner knows who to call first. Open one, and the AI has already collected the job and a good callback time. And this is the human-in-the-loop part: the owner types a few words, in any language, and the AI drafts the full reply in the business's tone. The owner stays in control, without typing the whole message.</aside>
+</section>
+
+<!-- 6e. Our onboarding (Nicole 12-04) -->
+<section class="slide">
+  <div class="k">What we built · Onboarding</div>
+  <h2>Onboarding in four steps, on the owner's own phone</h2>
+  <div class="row" style="gap:16px; align-items:stretch; margin-top:4px">
+    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">1</div><div style="font-size:22px; font-weight:800; margin-top:6px">Install the app</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Android APK on the phone the owner already uses. Same number.</div><div style="font-size:150px; margin-top:70px">📲</div><div style="font-size:20px; color:#0F4935; font-weight:800; line-height:1.4; background:#E3F1EA; border-radius:8px; padding:10px 12px; margin-top:6px">No sales call, no port, no new number. The owner can set it up alone.</div></div>
+    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">2</div><div style="font-size:22px; font-weight:800; margin-top:6px">Upload what you know</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Price list, FAQ, files or links. It becomes the AI’s business memory.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-33s.png" style="width:100%"></div></div>
+    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">3</div><div style="font-size:22px; font-weight:800; margin-top:6px">Practice with Amy</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">Try conversations and fix answers before any customer sees them.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-4s-off-duty.png" style="width:100%"></div></div>
+    <div class="card" style="flex:1; padding:18px; text-align:center"><div style="font-family:DeckDisplay,serif; font-size:36px; font-weight:800; color:var(--g); line-height:1">4</div><div style="font-size:22px; font-weight:800; margin-top:6px">Put Amy on duty</div><div style="font-size:17px; color:var(--m); margin-top:4px; line-height:1.4">One tap. From now on, missed callers get a text back.</div><div style="border:6px solid #1D1B18; border-radius:22px; overflow:hidden; width:236px; height:500px; margin:8px auto 0; background:#fff"><img src="img/frame-9s.png" style="width:100%"></div></div>
+  </div>
+  <div class="foot"><span>Screens from the Android app (demo build, made-up data), recorded 2026-12-02</span><span>6e</span></div>
+  <aside class="notes">And here's our onboarding, in four steps. One: install the app on the phone you already use. Same number. Two: upload what you know, your price list, FAQ, files or links. That becomes the AI's business memory. Three: practice with Amy, and fix any answer before a customer sees it. Four: tap to put Amy on duty. No sales call, no port, no new number. The owner can do it alone.</aside>
 </section>
 
 <!-- Cost structure: voice vs text -->
