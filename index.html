@@ -551,26 +551,33 @@ aside.notes{display:none !important}
   <div class="k">Why existing fixes don't work · How each one works</div>
   <h2>Every fix moves the call somewhere else first</h2>
   <style>
-    .mech { width:100%; border-collapse:collapse; font-size:19px; line-height:1.32; margin-top:2px; }
-    .mech th { text-align:left; font-size:15px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:6px 10px; border-bottom:2px solid var(--line); }
-    .mech td { padding:11px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    .mech { width:100%; border-collapse:separate; border-spacing:0 2px; font-size:15px; line-height:1.27; margin-top:-4px; }
+    .mech th { text-align:left; font-size:12px; letter-spacing:.07em; text-transform:uppercase; color:var(--m); padding:4px 7px; border-bottom:2px solid var(--line); }
+    .mech td { padding:5px 7px; vertical-align:top; }
     .mech td.n { font-weight:800; }
-    .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; border-bottom:none; }
+    .mech td.bad { color:#9B2C1F; background:#FBE9E5; box-shadow:inset 0 0 0 1.5px #D9826F; border-radius:4px; }
+    .mech tr.prob td { color:#9B2C1F; font-size:14.5px; font-weight:700; padding:1px 7px 7px; border-bottom:1px solid var(--line); }
+    .mech tr.us td { background:#E3F1EA; color:#0F4935; font-weight:700; padding:7px; }
   </style>
   <table class="mech">
-    <colgroup><col style="width:13%"><col style="width:15%"><col style="width:24%"><col style="width:28%"><col style="width:20%"></colgroup>
-    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th></tr></thead>
+    <colgroup><col style="width:12%"><col style="width:13%"><col style="width:21%"><col style="width:24%"><col style="width:16%"><col style="width:14%"></colgroup>
+    <thead><tr><th>Product</th><th>When the call comes in</th><th>What the owner has to set up</th><th>The text to the customer comes from</th><th>Can the AI chat by text?</th><th>Cost (USD)</th></tr></thead>
     <tbody>
-      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers the call</td><td>Forward to a Smith.ai number, or port your number (7–10 business days)</td><td>Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td>No. One set message; replies go to a number you choose</td></tr>
-      <tr><td class="n">My AI Front Desk</td><td>An AI voice answers</td><td>Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td></tr>
-      <tr><td class="n">Birdeye Receptionist</td><td>Takes a voicemail</td><td>Forward unanswered calls to a dedicated Birdeye number</td><td>One auto-reply text, only to mobile callers, from a Birdeye number</td><td>No. Staff carry on in the Birdeye inbox</td></tr>
-      <tr><td class="n">GoHighLevel</td><td>Rings a HighLevel number</td><td>Buy a HighLevel number, or port yours (2–4 weeks)</td><td>“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td>Not this feature. It sends one message</td></tr>
-      <tr><td class="n">Podium</td><td>Rings your number, now on Podium</td><td>Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td></tr>
-      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone. Nothing to forward or port</td><td>From the owner's own phone and SIM number</td><td>Yes. Asks the owner when it isn't sure</td></tr>
+      <tr><td class="n">Smith.ai receptionists</td><td>A live person answers the call</td><td class="bad">Forward to a Smith.ai number, or port your number (7–10 business days)</td><td class="bad">Optional follow-up: one fixed message (400 characters max), $0.50 a call</td><td>No. One set message; replies go to a number you choose</td><td class="bad">$300 for 30 calls</td></tr>
+      <tr class="prob"><td></td><td colspan="5">⚠ Problem for the owner: pays per call, and the line has to be forwarded or moved.</td></tr>
+      <tr><td class="n">My AI Front Desk</td><td class="bad">An AI voice answers</td><td class="bad">Forward your line to the AI's own number</td><td>Help docs: from the Frontdesk number. Sales page: from your existing number once you “connect” it</td><td>Yes, two-way AI texting</td><td class="bad">$79–99 / month</td></tr>
+      <tr class="prob"><td></td><td colspan="5">⚠ Problem for the owner: the caller has to talk to a bot on the spot, and every call is forwarded to another number.</td></tr>
+      <tr><td class="n">Birdeye Receptionist</td><td class="bad">Takes a voicemail</td><td class="bad">Forward unanswered calls to a dedicated Birdeye number</td><td class="bad">One auto-reply text, only to mobile callers, from a Birdeye number</td><td class="bad">No. Staff carry on in the Birdeye inbox</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td></td><td colspan="5">⚠ Problem for the owner: the customer gets a voicemail and one text from a number they don't know. Nobody talks to them until staff reply.</td></tr>
+      <tr><td class="n">GoHighLevel</td><td class="bad">Rings a HighLevel number</td><td class="bad">Buy a HighLevel number, or port yours (2–4 weeks)</td><td class="bad">“Missed Call Text Back”: one message you write, from the number called if it can text, else another HighLevel number</td><td class="bad">Not this feature. It sends one message</td><td class="bad">$97–497 / month + usage fees</td></tr>
+      <tr class="prob"><td></td><td colspan="5">⚠ Problem for the owner: a new number or a 2–4 week port, a big monthly bill, and then only one canned text.</td></tr>
+      <tr><td class="n">Podium</td><td class="bad">Rings your number, now on Podium</td><td class="bad">Port your number to Podium (usually 10–14 days after the first onboarding call)</td><td>Automatic text from your business number, hosted by Podium</td><td>Yes, the AI Employee keeps texting</td><td class="bad">Price only on a sales call</td></tr>
+      <tr class="prob"><td></td><td colspan="5">⚠ Problem for the owner: the owner's number moves to Podium, and the price is only given on a sales call.</td></tr>
+      <tr class="us"><td class="n">Missed Call AI</td><td>Owner's own phone rings as usual</td><td>Install the app on the owner's Android phone. Nothing to forward or port</td><td>From the owner's own phone and SIM number</td><td>Yes. Asks the owner when it isn't sure</td><td>$5–25 / month (planned)</td></tr>
     </tbody>
   </table>
-  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com (help + ai-sms-agent) · support.birdeye.com · help.gohighlevel.com · podium.com/product/phones + Podium knowledge base</span><span>6b</span></div>
-  <aside class="notes">How do these tools actually work? Smith.ai: a real person answers. You forward your calls or move your number to them, and the most they text is one set message. My AI Front Desk: an AI voice answers, but you forward your line to their number first. Birdeye takes a voicemail and sends one auto-reply text from a Birdeye number. GoHighLevel and Podium: the call has to ring a number on their platform, so you buy a new number or move yours over. Podium's AI can then keep texting. Every one of them moves the call somewhere else first. We don't. The app is on the owner's own phone, and the text comes from the owner's own number.</aside>
+  <div class="foot"><span>Each vendor's own pages, read 2026-12-02 and re-read 2026-12-04: docs.smith.ai · myaifrontdesk.com · support.birdeye.com · help.gohighlevel.com · podium.com + Podium knowledge base · prices from each pricing page, 2026-12-02 (same as the cost slide)</span><span>6b</span></div>
+  <aside class="notes">How do these tools actually work, and what's the catch for the owner? Smith.ai: a real person answers, but you pay per call, about 300 dollars for 30 calls, and you forward or move your line. My AI Front Desk: 79 to 99 a month, and the caller has to talk to a bot, with your calls forwarded to their number. Birdeye: the customer gets a voicemail and one text from a number they don't know, and you only get a price on a sales call. GoHighLevel: 97 to 497 a month plus usage, a new number or a two-to-four week port, and then one canned text. Podium: your number moves to Podium, and again the price is only on a sales call. Every one of them moves the call somewhere else first. We don't. The app is on the owner's own phone, the text comes from the owner's own number, and we plan 5 to 25 dollars a month.</aside>
 </section>
 
 <!-- 7. Switching -->
